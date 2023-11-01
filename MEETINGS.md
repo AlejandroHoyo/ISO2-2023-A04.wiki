@@ -9,7 +9,7 @@ During this first meeting which lasted two hours, we focused on assimilating the
 
 _1.ROLE ASSIGNATION AND WORKING COUPLES_
 
-We decided the team organization and roles in team_organization.
+We decided on the team organization and roles in team_organization.
 
 _2.MEETING SCHEDULE_
 
@@ -33,3 +33,66 @@ Today the whole group attended the meeting.
 * Adrián
 * Anatoly
 * Öykü 
+
+# Meeting #2 (25/10/23)
+The second meeting was focused on improving the list of functional requirements of the previous meeting and reviewing their priorities, it lasted one and a half hours.
+
+**Planning for the meeting:**
+1.  Review Functional Requirements
+2.  Update and include Functional Requirements
+3.  Determine the priority of each Functional Requirement
+
+
+_1.REVIEW OF FUNCTIONAL REQUIREMENTS_
+
+We took a look at the list we made the previous date, finding out several mistakes in our approach.
+
+_2.UPDATE AND INCLUDE FUNCTIONAL REQUIREMENTS_
+
+After discussing the modifications to the list, we added some new functional requirements and deleted some of them as well
+
+_3.DETERMINE PRIORITIES_
+
+Once we had the list, we decided the priority each FR had on our project developing a total of 5 levels of priority.
+
+Meeting #2 was a crucial step in refining and enhancing the list of functional requirements for the project. It facilitated a more accurate understanding of the project's needs, identified areas for improvement, and established clear priorities for development. The iterative nature of requirement gathering and prioritization is expected to contribute to the success of the project in the long run.
+
+**Attendance:**
+
+Today the whole group attended the meeting.
+* Luis
+* Alejandro
+* Juan
+* Sergio
+* Adrián
+* Anatoly
+* Öykü 
+
+# Meeting #3 (01/11/23)
+During the third meeting, the use cases were determined, as well as the modules in which the program will be divided.
+
+**Planning for the meeting:**
+1.  Grouping functional requirements on Use Cases
+2.  Deciding the modules of our project
+
+_1.GROUPING FUNCTIONAL REQUIREMENTS INTO USE CASES_
+ In this part of the meeting, the focus is on organizing the functional requirements into use cases. By grouping functional requirements into use cases, we created a clear structure for understanding how different aspects of the system will work. Each use case will involve a set of related requirements that collectively fulfill a specific function within the system.
+
+_2.MODULES OF THE PROJECT_
+
+
+_3.PROJECT REVIEW_
+
+We reviewed all the functions outlined in the statement and translated them into functional requirements. Additionally, we provided an explanation of the criteria and considerations that guided our decision-making when formulating these functional requirements.
+
+**Attendance:**
+
+Today the whole group attended the meeting.
+* Luis
+* Alejandro
+* Juan
+* Sergio
+* Adrián
+* Anatoly
+* Öykü 
+
