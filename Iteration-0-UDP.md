@@ -79,7 +79,7 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 This group focuses on functionalities that are relevant to all users of the system, particularly attendees.
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|-------|-----------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1   | Login                       | 1        | 1   | 2        | 4      | 3              | 2       |
+| FR1 | UC1   | Login and registration      | 1        | 1   | 2        | 4      | 3              | 2       |
 | FR4 | UC4   | Register for an event       | 2        | 2   | 3        | 3      | 4              | 1       |
 | FR5 | UC5   | Consult available events    | 3        | 1   | 2        | 3      | 3              | 2       |
 | FR6 | UC6   | Perform queries             | 3        | 3   | 4        | 5      | 6              | 4       |
@@ -92,7 +92,7 @@ This group focuses on functionalities that are relevant to all users of the syst
 This group is focused on functionalities related to the management and oversight of events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1  | UC1   | Login                         | 1        | 1   | 2        | 2      | 2              | 2       |
+| FR1 | UC1   | Login and registration         | 1        | 1   | 2        | 4      | 3              | 2       |
 | FR9  | UC9   | Assign users to subject       | 3        | 4   | 6        | 7      | 6              | 3       |
 | FR13 | UC13  | Generate reports of surveys   | 6        | 2   | 3        | 4      | 4              | 2       |
 ### Functional Group 3: Event Organizer
@@ -100,7 +100,7 @@ This group is focused on functionalities related to the management and oversight
 This group includes functionalities specifically designed for users who organize events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1  | UC1   | Login                         | 1        | 1   | 2        | 2      | 2              | 2       |
+| FR1  | UC1   | Login and registration        | 1        | 1   | 2        | 2      | 2              | 2       |
 | FR2  | UC2   | Event Management              | 2        | 2   | 3        | 4      | 4              | 3       |
 | FR3  | UC3   | Open an event                 | 3        | 2   | 3        | 4      | 4              | 3       |
 | FR10 | UC10  | Create certificates of attendance | 4   | 2   | 4        | 5      | 4              | 2       |
@@ -109,7 +109,7 @@ This group includes functionalities specifically designed for users who organize
 ## Functional Grouping
 | REC | UC | DEFINITION | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|----|------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1 | Login | 1 | 3 | 6 | 8 | 7 | 6 |
+| FR1 | UC1 | Login and registration | 1 | 3 | 6 | 8 | 7 | 6 |
 | FR2 | UC2 | Event Management | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR3 | UC3 | Open an event | 3 | 2 | 3 | 4 | 4 | 3 |
 | FR4 | UC4 | Register for an event | 2 | 2 | 3 | 3 | 4 | 1 |
