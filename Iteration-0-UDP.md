@@ -122,7 +122,6 @@ This group includes functionalities specifically designed for users who organize
 | FR11 | UC11 | Request certificate | 4 | 2 | 3 | 4 | 5 | 3 |
 | FR12 | UC12 | Launch and manage queries | 5 | 2 | 3 | 4 | 4 | 3 |
 | FR13 | UC13 | Generate reports | 6 | 2 | 3 | 4 | 5 | 2 |
-| FR14 | UC14 | Edit or delete an event | 2 | 2 | 3 | 4 | 4 | 2 |
 
 | Estimated | Meetings | Buffer Time | TOTAL |
 |-----------|----------|-------------|-------|
