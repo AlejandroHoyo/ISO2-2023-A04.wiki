@@ -54,6 +54,51 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 | Elaboration    | it1, it2, it3, it4                |
 | Construction   | it5, it6, it7, it8, it9, it10     |
 | Transition     | it11, it12, it13                  |
+# 3. Use Case Diagrams
+**Each diagram:**
+- Represent Actors as the identified user types.
+- Outline Use Cases as the functionalities each actor interacts with.
+- Connect actors to their use cases to illustrate the interactions within the system.
+
+## 1. Event Organizer
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/d25623f2-71db-40fb-a7b2-cb371e3f8aae)
+
+**Primary Actor:** Event Organizer
+
+**Use Cases:**
+- Event management
+- Create events
+- Categorize events
+- Plan events
+- Open an event
+- Create certificates of attendance
+- Launch and manage queries
+
+## 2. Event Manager
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/1051949e-59d9-45c5-bb18-5ef9626695b8)
+
+**Primary Actor:** Event Manager
+**Use Cases:**
+- Assign user to subjects
+- Generate reports
+
+## 3. Event Attendee
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/76bd4449-40ba-457c-ab45-f73e1b2970e9)
+**Primary Actor:** Event Attendee
+
+**Use Cases:**
+- 
+- 
+
+## 4. Login
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/86c8d585-dc2c-4065-a313-d9c051d3d5fa)
+
+**Primary Actor:** User
+
+**Use Cases:**
+- Login
+- Register
+
 # 4. Time Estimation 
 ### Functional Group 1: Event Attendee
 
@@ -109,7 +154,10 @@ This group includes functionalities specifically designed for users who organize
 |-----------|----------|-------------|-------|
 | 247 | 18 | 10 | 275 |
 
-Total number of time need to finish iterations is estimated for 275 hours. In order to reduce overall time and cost we decided to work in parallel. We split our team into design
+The total number of time needed to finish iterations is estimated at 275 hours including meetings and buffer time. In order to reduce overall time and cost we decided to work in parallel. We split our team into:
+* Requirement analysis: G3
+* Design: G1
+* Testing: G2
 
 
 
