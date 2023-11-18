@@ -19,14 +19,16 @@ In the case of any error appearances or bug that have to be fix we will solved o
 * 10 bug fixes in iteration 8: v.0.8.10
 
 With the completition of each iteration testing, commits will be done in each branch and we will move forward to the next iteration, specifying the version of the code that depends on the bug fixes in each iteration after the testing of each iteration.
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
-Iteration 1: v.0.0.0 -> v.0.1.0
+1. Iteration 1: v.0.0.0 -> v.0.1.0
+1. Iteration 2: v.0.1.0 -> v.0.2.0
+1. Iteration 3: v.0.2.0 -> v.0.3.0
+1. Iteration 4: v.0.3.0 -> v.0.4.0
+1. Iteration 5: v.0.4.0 -> v.0.5.0
+1. Iteration 6: v.0.5.0 -> v.0.6.0
+1. Iteration 7: v.0.6.0 -> v.0.7.0
+1. Iteration 8: v.0.7.0 -> v.0.8.0
+1. Iteration 9: v.0.8.0 -> v.0.9.0
+1. Iteration 10: v.0.9.0 -> v.0.10.0
+1. Iteration 11: v.0.10.0 -> v.0.11.0
+1. Iteration 12: v.0.11.0 -> v.0.12.0
+1. Iteration 13: v.0.12.0 -> v.0.13.0
