@@ -84,7 +84,9 @@ _2.MODULES OF THE PROJECT_
 _3.PROJECT REVIEW_
 
 We reviewed all the functions outlined in the statement and translated them into functional requirements. Additionally, we provided an explanation of the criteria and considerations that guided our decision-making when formulating these functional requirements.
-
+**Planning for the meeting:**
+1.  Carry out time estimation
+2.  Design Iteration Plan
 **Attendance:**
 
 Today the whole group attended the meeting.
@@ -96,3 +98,31 @@ Today the whole group attended the meeting.
 * Anatoly
 * Öykü 
 
+# Meeting #4 (18/11/23)
+In this meeting, we decided to take a new approach we had on the functional groups, iterations, and time estimations, deciding to group them by user type. We also dedicated time to creating the UC diagrams and determining the quality characteristics. Duration of the meeting: 3 hours.
+
+**Planning for the meeting:**
+1.  Update Functional Grouping of Functional Requirements
+2.  Revise iteration plan
+3.  Design Use Case Diagrams
+4.  Quality characteristics.
+
+_1.Update fuctional grouping_
+We revised the functional groups by categorizing them according to the different types of users involved in our project, such as Event Organizers, Attendees, and Event Managers.
+
+_2.Revise iteration plan_
+The revised iteration plan considers the 13 iterations and divides them into the Inception, Elaboration, Construction, and Transition phases of the Unified Process.
+
+_3.Design UC Diagrams_
+We dedicated time to creating UC diagrams for each functional group. These diagrams are crucial for visualizing the interactions between users and the system, aiding in understanding and implementation.
+
+_4.Quality Characteristics_
+Our discussion also covered the quality characteristics essential for the project. We focused on defining attributes like functional adequacy, portability, and security, which are critical to ensuring the success and reliability of our application.
+
+
+**Attendance:**
+* Luis
+* Alejandro
+* Juan
+* Sergio
+* Adrián
