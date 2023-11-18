@@ -1,0 +1,1 @@
+In this section, we will carry out the configuration plan our project will follow.
