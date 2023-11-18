@@ -7,7 +7,7 @@ The group has been divided into two couples and one group of three. Throughout t
 
 To structure our project, we have determined the following assignments for the various roles:
 
-**Manager:** Alejandro Del Hoyo Abad# 
+**Manager:** Alejandro Del Hoyo Abad
 
 **Secretary:** Luis Eduardo Fernández-Medina Cimas
 
