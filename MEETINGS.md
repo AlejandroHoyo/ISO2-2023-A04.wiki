@@ -7,6 +7,7 @@ During this first meeting which lasted two hours, we focused on assimilating the
 3.  Project review
 4.  Functional Requirements
 
+
 _1.ROLE ASSIGNATION AND WORKING COUPLES_
 
 We decided on the team organization and roles in team_organization.
@@ -106,20 +107,27 @@ In this meeting, we decided to take a new approach we had on the functional grou
 2.  Revise iteration plan
 3.  Design Use Case Diagrams
 4.  Quality characteristics.
+5.  Versioning
 
 _1.Update fuctional grouping_
+
 We revised the functional groups by categorizing them according to the different types of users involved in our project, such as Event Organizers, Attendees, and Event Managers.
 
 _2.Revise iteration plan_
+
 The revised iteration plan considers the 13 iterations and divides them into the Inception, Elaboration, Construction, and Transition phases of the Unified Process.
 
 _3.Design UC Diagrams_
+
 We dedicated time to creating UC diagrams for each functional group. These diagrams are crucial for visualizing the interactions between users and the system, aiding in understanding and implementation.
 
 _4.Quality Characteristics_
+
 Our discussion also covered the quality characteristics essential for the project. We focused on defining attributes like functional adequacy, portability, and security, which are critical to ensuring the success and reliability of our application.
 
+_5.Versioning_
 
+Based on the content of the latest version of the iteration plan and the changes in approach regarding the functional groups we developed the verioning for the project.
 **Attendance:**
 * Luis
 * Alejandro
