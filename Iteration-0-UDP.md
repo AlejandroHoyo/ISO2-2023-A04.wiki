@@ -11,7 +11,7 @@ To structure our project, we have determined the following assignments for the v
 
 **Secretary:** Luis Eduardo Fernández-Medina Cimas
 
-# Functional Requirements and Use Cases
+# 2. Functional Requirements and Use Cases
 ## Functional Groups
 ### Functional Group 1: Event Attendee
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
