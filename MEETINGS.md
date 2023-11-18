@@ -103,7 +103,7 @@ Today the whole group attended the meeting.
 * Öykü 
 
 # Meeting #4 (18/11/23)
-In this meeting, we decided to take a new approach we had on the functional groups, iterations, and time estimations, deciding to group them by user type. We also dedicated time to creating the UC diagrams and determining the quality characteristics. Duration of the meeting: 3 hours.
+In this meeting, we decided to take a new approach we had on the functional groups, iterations, and time estimations, deciding to group them by user type. We also dedicated time to creating the UC diagrams and determining the quality characteristics as well as deciding the roles for each group division. Duration of the meeting: 3 hours.
 
 **Planning for the meeting:**
 1.  Update Functional Grouping of Functional Requirements
@@ -111,6 +111,7 @@ In this meeting, we decided to take a new approach we had on the functional grou
 3.  Design Use Case Diagrams
 4.  Quality characteristics.
 5.  Versioning
+6.  Set group roles
 
 _1.Update fuctional grouping_
 
@@ -132,10 +133,11 @@ _5.Versioning_
 
 Based on the content of the latest version of the iteration plan and the changes in approach regarding the functional groups we developed the verioning for the project.
 
-_4.Group roles_
-Requirement analysis:
-Design:
-Testing:
+_6.Group roles_
+We agreed to split the roles in the following way:
+1. Requirement analysis: G3
+1. Design: G1
+1. Testing: G2
 
 **Attendance:**
 
