@@ -12,7 +12,7 @@ The format that is going to be used for versioning is M.m.p (Major.Minor.Patch).
 * iteration 1 - v.0.1.0 - v.0.1.2
 * iteration 2 - v.0.2.0 - v.0.2.1
 * .....
-* iteration 9 - v.0.9.0
+* iteration 13 - v.0.13.0
 
 In the case of any error appearances or bug that have to be fix we will solved or errors and bugs on corresponding test branch and the "Patch" number will be increased, e.g.:
 * An error in testing it2 that leads us to fix 3 bugs: v.0.2.3
