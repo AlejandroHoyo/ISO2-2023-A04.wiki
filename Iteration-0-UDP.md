@@ -11,9 +11,53 @@ To structure our project, we have determined the following assignments for the v
 
 **Secretary:** Luis Eduardo Fernández-Medina Cimas
 
-# 2. Functional Requirements and Use Cases
+# 2. Functional Requirements 
 ## Functional Groups
+We talked about the project's scope and agreed on the functional requirements for each user category. To clarify the functional requirements listed, we have decided to provide explanations for the functions encompassed by each FR.
+* **FR1 - Login:** Enables users to log in and register in the system.  
+* **FR2 - Event Management:** Allows organizers to manage various aspects of events.  
+* **FR3 - Open a Particular Event:** Organizers can open specific events for attendance and other activities.  
+* **FR4 - Register for an Event:** Attendees can register for events of their interest.  
+* **FR5 - Consult Available Events:** Attendees can view and consult details about available events.  
+* **FR6 - Perform Queries:** Allows attendees to perform queries or searches within the system.  
+* **FR7 - Add Events to Individual Calendar:** Attendees can add events to their personal calendars.  
+* **FR8 - Evaluate an Event:** Enables attendees to evaluate or provide feedback on events.  
+* **FR9 - Assign Users to Subjects:** Allows managers to assign users to specific subjects or categories.  
+* **FR10 - Create Certificates of Attendance:** Organizers can generate certificates of attendance for event participants.  
+* **FR11 - Request Certificate:** Attendees can request certificates for the events they have attended.  
+* **FR12 - Launch and Manage Queries:** Allows organizers to launch and manage queries within the system for event management.  
+* **FR13 - Generate Reports:** Event Managers can generate various reports related to the events and attendance.
+
+Next, we've aligned the Functional Requirements (FRs) with their respective Use Cases (UCs) and prioritized these UCs. Our prioritization criteria focus on prioritizing the main information management aspects. Then, we have mapped the Use Cases to specific iterations, taking into account the key milestones at each stage.
+| FR   | UC  | Priority | Iteration | Functional Group | Definition                        |
+|------|-----|----------|-----------|------------------|-----------------------------------|
+| FR1  | UC1 | 1        | 1         | All Users        | Login and registration            |
+| FR2  | UC2 | 2        | 2         | Event Organizer  | Event management                  |
+| FR3  | UC3 | 3        | 3         | Event Organizer  | Open a particular event           |
+| FR4  | UC4 | 3        | 4         | Event Attendee   | Register for an event             |
+| FR5  | UC5 | 3        | 5         | Event Attendee   | Consult available events          |
+| FR6  | UC6 | 3        | 6         | Event Attendee   | Perform queries                   |
+| FR7  | UC7 | 3        | 7         | Event Attendee   | Add events to individual calendar |
+| FR8  | UC8 | 4        | 8         | Event Attendee   | Evaluate an event                 |
+| FR9  | UC9 | 3        | 9         | Event Manager    | Assign users to subjects          |
+| FR10 | UC10| 4        | 10        | Event Organizer  | Create certificates of attendance |
+| FR11 | UC11| 4        | 11        | Event Attendee   | Request certificate               |
+| FR12 | UC12| 5        | 12        | Event Organizer  | Launch and manage queries         |
+| FR13 | UC13| 6        | 13        | Event Manager    | Generate reports                  |
+
+### Iteration Plan
+In the beginning phase, called Inception, the goal is to set the project's main goals and start its basic design. The first step, Iteration 1, is about making sure users can sign up and log in. Next, in the Elaboration Phase, the team looks closely at the project's needs and improves the design. This phase includes three steps (Iterations 2 to 4) that deal with managing events, opening specific events, and letting attendees sign up for events. The Construction Phase is about building the main parts of the project. This includes six steps (Iterations 5 to 10), where the team works on features like looking at events, searching, adding events to calendars, reviewing events, putting users in groups, and making attendance certificates. Lastly, in the Transition Phase, the focus is on getting everything ready for use, testing everything thoroughly, and making sure it all works well. This final part has three steps (Iterations 11 to 13), focusing on getting certificates for events, handling searches, and creating reports.
+
+| Phase          | Iterations                        |
+|----------------|-----------------------------------|
+| Inception      | it0                               |
+| Elaboration    | it1, it2, it3, it4                |
+| Construction   | it5, it6, it7, it8, it9, it10     |
+| Transition     | it11, it12, it13                  |
+# 4. Time Estimation 
 ### Functional Group 1: Event Attendee
+
+This group focuses on functionalities that are relevant to all users of the system, particularly attendees.
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|-------|-----------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1 | UC1   | Login                       | 1        | 1   | 2        | 4      | 3              | 2       |
@@ -26,12 +70,15 @@ To structure our project, we have determined the following assignments for the v
 
 ### Functional Group 2: Event Manager
 
+This group is focused on functionalities related to the management and oversight of events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1  | UC1   | Login                         | 1        | 1   | 2        | 2      | 2              | 2       |
 | FR9  | UC9   | Assign users to subject       | 3        | 4   | 6        | 7      | 6              | 3       |
 | FR13 | UC13  | Generate reports of surveys   | 6        | 2   | 3        | 4      | 4              | 2       |
 ### Functional Group 3: Event Organizer
+
+This group includes functionalities specifically designed for users who organize events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1  | UC1   | Login                         | 1        | 1   | 2        | 2      | 2              | 2       |
@@ -62,6 +109,7 @@ To structure our project, we have determined the following assignments for the v
 |-----------|----------|-------------|-------|
 | 247 | 18 | 10 | 275 |
 
+Total number of time need to finish iterations is estimated for 275 hours. In order to reduce overall time and cost we decided to work in parallel. We split our team into design
 
 
 
