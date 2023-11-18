@@ -128,7 +128,9 @@ Our discussion also covered the quality characteristics essential for the projec
 _5.Versioning_
 
 Based on the content of the latest version of the iteration plan and the changes in approach regarding the functional groups we developed the verioning for the project.
+
 **Attendance:**
+
 * Luis
 * Alejandro
 * Juan
