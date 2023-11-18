@@ -24,6 +24,9 @@ _4.FUNCTIONAL REQUIREMENTS_
 
 We reviewed all the functions outlined in the statement and translated them into functional requirements. Additionally, we provided an explanation of the criteria and considerations that guided our decision-making when formulating these functional requirements.
 
+
+
+
 **Attendance:**
 
 Today the whole group attended the meeting.
@@ -128,6 +131,11 @@ Our discussion also covered the quality characteristics essential for the projec
 _5.Versioning_
 
 Based on the content of the latest version of the iteration plan and the changes in approach regarding the functional groups we developed the verioning for the project.
+
+_4.Group roles_
+Requirement analysis:
+Design:
+Testing:
 
 **Attendance:**
 
