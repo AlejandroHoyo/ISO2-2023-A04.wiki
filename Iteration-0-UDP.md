@@ -110,7 +110,7 @@ This group includes functionalities specifically designed for users who organize
 | FR2 | UC2 | Event Management | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR3 | UC3 | Open an event | 3 | 2 | 3 | 4 | 4 | 3 |
 | FR4 | UC4 | Register for an event | 2 | 2 | 3 | 3 | 4 | 1 |
-| FR5 | UC5 | Consult available events | 3 | 1 | 2 | 3 | 3 | 2 |
+| FR5 | UC5 | Calendar managment for events | 3 | 2 | 2 | 3 | 3 | 4 |
 | FR6 | UC6 | Perform queries | 3 | 3 | 4 | 5 | 6 | 4 |
 | FR7 | UC7 | Evaluate an event | 6 | 2 | 3 | 4 | 5 | 3 |
 | FR8 | UC8 | Assign users to subject | 3 | 4 | 6 | 7 | 6 | 3 |
