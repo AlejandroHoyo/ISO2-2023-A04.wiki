@@ -32,7 +32,7 @@ Next, we've aligned the Functional Requirements (FRs) with their respective Use 
 |------|-----|----------|-----------|------------------|-----------------------------------|
 | FR1  | UC1 | 1        | 1         | All Users        | Login and registration            |
 | FR2  | UC2 | 2        | 2         | Event Organizer  | Event management                  |
-| FR3  | UC3 | 3        | 3         | Event Organizer  | Open a particular event           |
+| FR3  | UC3 | 2        | 3         | Event Organizer  | Open a particular event           |
 | FR4  | UC4 | 3        | 4         | Event Attendee   | Register for an event             |
 | FR5  | UC5 | 3        | 5         | Event Attendee   | Calendar managment for events     |
 | FR6  | UC6 | 3        | 6         | Event Attendee   | Perform queries                   |
@@ -99,7 +99,7 @@ This group includes functionalities specifically designed for users who organize
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1  | UC1   | Login and registration        | 1        | 1   | 2        | 2      | 2              | 2       |
 | FR2  | UC2   | Event Management              | 2        | 2   | 3        | 4      | 4              | 3       |
-| FR3  | UC3   | Open an event                 | 3        | 2   | 3        | 4      | 4              | 3       |
+| FR3  | UC3   | Open an event                 | 2        | 2   | 3        | 4      | 4              | 3       |
 | FR9  | UC9  | Create certificates of attendance | 4   | 2   | 4        | 5      | 4              | 2       |
 | FR8  | UC8  | Launch and manage queries     | 5        | 2   | 3        | 4      | 4              | 3       |
 
@@ -108,7 +108,7 @@ This group includes functionalities specifically designed for users who organize
 |-----|----|------------|----------|-----|----------|--------|----------------|---------|
 | FR1 | UC1 | Login and registration | 1 | 3 | 6 | 8 | 7 | 6 |
 | FR2 | UC2 | Event Management | 2 | 2 | 3 | 4 | 4 | 3 |
-| FR3 | UC3 | Open an event | 3 | 2 | 3 | 4 | 4 | 3 |
+| FR3 | UC3 | Open an event | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR4 | UC4 | Register for an event | 2 | 2 | 3 | 3 | 4 | 1 |
 | FR5 | UC5 | Calendar managment for events | 3 | 2 | 2 | 3 | 3 | 4 |
 | FR6 | UC6 | Perform queries | 3 | 3 | 4 | 5 | 6 | 4 |
