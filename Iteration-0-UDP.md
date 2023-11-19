@@ -121,12 +121,16 @@ This group includes functionalities specifically designed for users who organize
 
 | Estimated | Meetings | Buffer Time | TOTAL |
 |-----------|----------|-------------|-------|
-| 247 | 18 | 10 | 275 |
+| 282 | 18 | 10 | 310 |
 
-The total number of time needed to finish iterations is estimated at 275 hours including meetings and buffer time. In order to reduce overall time and cost we decided to work in parallel. We split our team into:
+The total number of time needed to finish iterations is estimated at 310 hours including meetings and buffer time. In order to reduce overall time and cost we decided to work in parallel. We split our team into:
 * Requirement analysis: G3
 * Design: G1
 * Testing: G2
+
+![Calendar](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/01301d47-25c8-4f64-8c41-a47dbe35fed4)
+
+![total_hours](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/db16ebe7-7e6d-4e34-b584-eee9d765249b)
 
 
 
