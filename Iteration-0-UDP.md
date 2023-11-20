@@ -20,28 +20,28 @@ We talked about the project's scope and agreed on the functional requirements fo
 * **FR4 - Register for an Event:** Attendees can register for events of their interest.  
 * **FR5 - Calendar management for events:** Attendees can view available events and add them to their personal calendars.  
 * **FR6 - Perform Queries:** Allows attendees to perform queries or searches within the system.  
-* **FR7 - Evaluate an Event:** Enables attendees to evaluate or provide feedback on events.  
+* **FR7 - Generate Reports:** Event Managers can generate various reports related to the events and attendance.  
 * **FR8 - Assign Users to Subjects:** Allows managers to assign users to specific subjects or categories.  
 * **FR9 - Create Certificates of Attendance:** Organizers can generate certificates of attendance for event participants.  
 * **FR10 - Request Certificate:** Attendees can request certificates for the events they have attended.  
-* **FR11 - Launch and Manage Queries:** Allows organizers to launch and manage queries within the system for event management.  
-* **FR12 - Generate Reports:** Event Managers can generate various reports related to the events and attendance.
+* **FR11 - Evaluate an Event:** Enables attendees to evaluate or provide feedback on events.  
+* **FR12 - Launch and Manage Queries:** Allows organizers to launch and manage queries within the system for event management.
 
-Next, we've aligned the Functional Requirements (FRs) with their respective Use Cases (UCs) and prioritized these UCs. Our prioritization criteria focus on prioritizing the main information management aspects. Then, we have mapped the Use Cases to specific iterations, taking into account the key milestones at each stage.
+Next, we've aligned the Functional Requirements (FRs) with their respective Use Cases (UCs) and prioritized these UCs. Our prioritization criteria focus on prioritizing the main information management aspects. Then, for this project, our approach involves focusing on one use case per iteration, allowing us to concentrate our efforts and resources effectively.
 | FR   | UC  | Priority | Iteration | Functional Group | Definition                        |
 |------|-----|----------|-----------|------------------|-----------------------------------|
 | FR1  | UC1 | 1        | 1         | All Users        | Login                             |
 | FR2  | UC2 | 2        | 2         | Event Organizer  | Event management                  |
 | FR3  | UC3 | 2        | 3         | Event Organizer  | Open a particular event           |
-| FR4  | UC4 | 3        | 4         | Event Attendee   | Register for an event             |
-| FR5  | UC5 | 3        | 5         | Event Attendee   | Calendar management for events    |
+| FR4  | UC4 | 3        | 3         | Event Attendee   | Register for an event             |
+| FR5  | UC5 | 3        | 4         | Event Attendee   | Calendar management for events    |
 | FR6  | UC6 | 3        | 6         | Event Attendee   | Perform queries                   |
-| FR7  | UC7 | 4        | 8         | Event Attendee   | Evaluate an event                 |
+| FR7  | UC7 | 6        | 12        | Event Manager    | Generate reports                  |
 | FR8  | UC8 | 3        | 9         | Event Manager    | Assign users to subjects          |
 | FR9  | UC9 | 4        | 10        | Event Organizer  | Create certificates of attendance |
 | FR10 | UC10| 4        | 11        | Event Attendee   | Request certificate               |
-| FR11 | UC11| 5        | 12        | Event Organizer  | Launch and manage queries         |
-| FR12 | UC12| 6        | 13        | Event Manager    | Generate reports                  |
+| FR11 | UC11| 5        | 10        | Event Attendee   | Evaluate event                    |
+| FR12 | UC12| 6        | 11        | Event Organizer  | Launch and manage queries         |
 
 ### Iteration Plan
 In the beginning phase, called Inception, the goal is to set the project's main goals and start its basic design. The first step, Iteration 1, is about making sure users can sign up and log in. Next, in the Elaboration Phase, the team looks closely at the project's needs and improves the design. This phase includes three steps (Iterations 2 to 4) that deal with managing events, opening specific events, and letting attendees sign up for events. The Construction Phase is about building the main parts of the project. This includes six steps (Iterations 5 to 10), where the team works on features like looking at events, searching, adding events to calendars, reviewing events, putting users in groups, and making attendance certificates. Lastly, in the Transition Phase, the focus is on getting everything ready for use, testing everything thoroughly, and making sure it all works well. This final part has three steps (Iterations 10 to 12), focusing on getting certificates for events, handling searches, and creating reports.
@@ -81,11 +81,11 @@ Secondly, regarding the architecture, our strategy incorporates the design and i
 This group focuses on functionalities that are relevant to all users of the system, particularly attendees.
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|-------|-----------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1   | Login                       |  1        | 1   | 2        | 4      | 3              | 2       |
+| FR1 | UC1   | Login                       |  1       | 1   | 2        | 4      | 3              | 2       |
 | FR4 | UC4   | Register for an event       | 3        | 2   | 3        | 3      | 4              | 1       |
-| FR5 | UC5   | Calendar management for events| 3        | 1   | 2        | 3      | 3              | 2       |
+| FR5 | UC5   | Calendar management for events| 3      | 1   | 2        | 3      | 3              | 2       |
 | FR6 | UC6   | Perform queries             | 3        | 3   | 4        | 5      | 6              | 4       |
-| FR7 | UC7   | Evaluate an event           | 6        | 2   | 3        | 4      | 5              | 3       |
+| FR11 | UC11 | Evaluate an event           | 5        | 2   | 3        | 4      | 5              | 3       |
 | FR10| UC10  | Request certificate         | 4        | 2   | 3        | 4      | 5              | 3       |
 
 ### Functional Group 2: Event Manager
@@ -95,7 +95,7 @@ This group is focused on functionalities related to the management and oversight
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1 | UC1   | Login                          | 1        | 1   | 2        | 4      | 3              | 2       |
 | FR8  | UC8   | Assign users to subject       | 3        | 4   | 6        | 7      | 6              | 3       |
-| FR12 | UC12  | Generate reports of surveys   | 6        | 2   | 3        | 4      | 4              | 2       |
+| FR7 | UC7  | Generate reports of surveys     | 6        | 2   | 3        | 4      | 4              | 2       |
 ### Functional Group 3: Event Organizer
 
 This group includes functionalities specifically designed for users who organize events.
@@ -104,24 +104,24 @@ This group includes functionalities specifically designed for users who organize
 | FR1  | UC1   | Login                         | 1        | 1   | 2        | 2      | 2              | 2       |
 | FR2  | UC2   | Event Management              | 2        | 2   | 3        | 4      | 4              | 3       |
 | FR3  | UC3   | Open an event                 | 2        | 2   | 3        | 4      | 4              | 3       |
-| FR9  | UC9  | Create certificates of attendance | 4   | 2   | 4        | 5      | 4              | 2       |
-| FR8  | UC8  | Launch and manage queries     | 5        | 2   | 3        | 4      | 4              | 3       |
+| FR9  | UC9  | Create certificates of attendance| 4   | 2   | 4        | 5      | 4              | 2       |
+| FR12  | UC12  | Launch and manage queries     | 6        | 2   | 3        | 4      | 4              | 3       |
 
 ## Functional Grouping
 | REC | UC | DEFINITION | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|----|------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1 | Login and registration | 1 | 3 | 6 | 8 | 7 | 6 |
+| FR1 | UC1 | Login  | 1 | 3 | 6 | 8 | 7 | 6 |
 | FR2 | UC2 | Event Management | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR3 | UC3 | Open an event | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR4 | UC4 | Register for an event | 3 | 2 | 3 | 3 | 4 | 1 |
-| FR5 | UC5 | Calendar managment for events | 3 | 2 | 2 | 3 | 3 | 4 |
+| FR5 | UC5 | Calendar management for events | 3 | 2 | 2 | 3 | 3 | 4 |
 | FR6 | UC6 | Perform queries | 3 | 3 | 4 | 5 | 6 | 4 |
-| FR7 | UC7 | Evaluate an event | 6 | 2 | 3 | 4 | 5 | 3 |
+| FR7 | UC7 | Generate reports | 6 | 2 | 3 | 4 | 5 | 3 |
 | FR8 | UC8 | Assign users to subject | 3 | 4 | 6 | 7 | 6 | 3 |
 | FR9 | UC9 | Create certificates of attendance | 4 | 2 | 4 | 5 | 5 | 2 |
 | FR10 | UC10 | Request certificate | 4 | 2 | 3 | 4 | 5 | 3 |
-| FR11 | UC11 | Launch and manage queries | 5 | 2 | 3 | 4 | 4 | 3 |
-| FR12 | UC12 | Generate reports | 6 | 2 | 3 | 4 | 5 | 2 |
+| FR11 | UC11 | Evaluate events | 5 | 2 | 3 | 4 | 4 | 3 |
+| FR12 | UC12 | Launch and manage queries | 6 | 2 | 3 | 4 | 5 | 2 |
 
 | Estimated | Meetings | Buffer Time | TOTAL |
 |-----------|----------|-------------|-------|
@@ -139,8 +139,8 @@ Therefore, with the following planning, all the iterations of the project are su
 ![total_hours](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/db16ebe7-7e6d-4e34-b584-eee9d765249b)
 
 # 6. Total budget
-In this scenario, the payable hours for each team member are determined by their respective roles. Firstly, we have a team comprising two Requirement Managers who charge at a rate of 100€/hour, totaling 200€/hour as they collaborate on requirements and corresponding analyses. Additionally, we have a second team of two designers, each charging at a rate of 60€/hour, totaling 120€/hour. Lastly,the third team includes two Implementers charging at a rate of 30€/hour and one Tester at 20€/hour, totaling 80€/hour for this group.
+In this scenario, the payable hours for each team member are determined by their respective roles. Firstly, we have a team comprising two requirement managers who charge at a rate of 100€/hour, totaling 200€/hour as they collaborate on requirements and corresponding analyses. Additionally, we have a second team of three designers, each charging at a rate of 60€/hour, totaling 180€/hour. Lastly, the third team includes one implementers charging at a rate of 30€/hour and one tester at 20€/hour. However, although these people belong to the same group, the number of hours worked by each one is done independently, as shown in the schedule above.
 
-Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (200 hours * 100€/hour for Requirement Managers) + (120 hours * 60€/hour for Designers) + (117 hours * 80€/hour for Implementers and Tester) + 1000€ (Iteration 0) + 2000€ (Final iteration) = 36960€.
+Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (60 hours * 200€/hour for requirement managers) + (105 hours * 180€/hour for designers) + (90 hours * 30€/hour for implementer) + (27 * 20€/hour for testers) + 1000€ (Iteration 0) + 2000€ (Final iteration) = 37140€
 
 Note: Time spent in project update meetings and addressing potential issues during various phases are not taking into account in the calculations as well as it's assumed that no supplementary expenses were added during the project.
