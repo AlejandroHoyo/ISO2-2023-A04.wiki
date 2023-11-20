@@ -138,9 +138,9 @@ Therefore, with the following planning, all the iterations of the project are su
 
 ![total_hours](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/db16ebe7-7e6d-4e34-b584-eee9d765249b)
 
-#6. Total budget
+# 6. Total budget
 In this scenario, the payable hours for each team member are determined by their respective roles. Firstly, we have a team comprising two Requirement Managers who charge at a rate of 100€/hour, totaling 200€/hour as they collaborate on requirements and corresponding analyses. Additionally, we have a second team of two designers, each charging at a rate of 60€/hour, totaling 120€/hour. Lastly,the third team includes two Implementers charging at a rate of 30€/hour and one Tester at 20€/hour, totaling 80€/hour for this group.
 
-Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (200 hours * 100€/hour for Requirement Managers) + (120 hours * 60€/hour for Designers) + (117 hours * 80€/hour for Implementers and Tester) + 1000€ (Iteration 0) + €2000 (Final iteration) = €36960.
+Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (200 hours * 100€/hour for Requirement Managers) + (120 hours * 60€/hour for Designers) + (117 hours * 80€/hour for Implementers and Tester) + 1000€ (Iteration 0) + 2000€ (Final iteration) = 36960€.
 
-Note: Time spent in project update meetings and addressing potential issues during various phases are not taking into account in the calculations as well as it's assumed that no supplementary expenses were added during the project
+Note: Time spent in project update meetings and addressing potential issues during various phases are not taking into account in the calculations as well as it's assumed that no supplementary expenses were added during the project.
