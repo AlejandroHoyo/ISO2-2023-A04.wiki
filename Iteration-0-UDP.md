@@ -14,7 +14,7 @@ To structure our project, we have determined the following assignments for the v
 # 2. Functional Requirements 
 ## Functional Groups
 We talked about the project's scope and agreed on the functional requirements for each user category. To clarify the functional requirements listed, we have decided to provide explanations for the functions encompassed by each FR.
-* **FR1 - Login:** Enables users to log in and register in the system.  
+* **FR1 - Login and registration:** Enables users to log in and register in the system.  
 * **FR2 - Event Management:** Allows organizers to manage various aspects of events.  
 * **FR3 - Open a Particular Event:** Organizers can open specific events for attendance and other activities.  
 * **FR4 - Register for an Event:** Attendees can register for events of their interest.  
@@ -30,7 +30,7 @@ We talked about the project's scope and agreed on the functional requirements fo
 Next, we've aligned the Functional Requirements (FRs) with their respective Use Cases (UCs) and prioritized these UCs. Our prioritization criteria focus on prioritizing the main information management aspects. Then, for this project, our approach involves focusing on one use case per iteration, allowing us to concentrate our efforts and resources effectively.
 | FR   | UC  | Priority | Iteration | Functional Group | Definition                        |
 |------|-----|----------|-----------|------------------|-----------------------------------|
-| FR1  | UC1 | 1        | 1         | All Users        | Login                             |
+| FR1  | UC1 | 1        | 1         | All Users        | Login and registration            |
 | FR2  | UC2 | 2        | 2         | Event Organizer  | Event management                  |
 | FR3  | UC3 | 2        | 3         | Event Organizer  | Open a particular event           |
 | FR4  | UC4 | 3        | 3         | Event Attendee   | Register for an event             |
@@ -72,8 +72,7 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 
 
 # 4. Crucial considerations of the project
-Firstly, for this project, our approach involves focusing on one use case per iteration, allowing us to concentrate our efforts and resources effectively.
-Secondly, regarding the architecture, our strategy incorporates the design and implementation of both frontend and backend components. The frontend, constituting the presentation layer, will be responsible for visually displaying data to users. This includes the user interface elements, layout, and interaction design aimed at providing an intuitive user experience. On the other hand, the backend, representing the domain layer, will encapsulate the business logic, processing user requests, executing operations, and managing data flow between the server and the frontend. Finally, guaranteeing the persistence of user and event-related data is a critical aspect of our project. To achieve this, the University of Castilla-La Mancha (UCLM) has provided us with a dedicated server located in Toledo. This server acts as the central repository for storing and managing all critical data related to users and events
+For this project, regarding the architecture, our strategy incorporates the design and implementation of both frontend and backend components. The frontend, constituting the presentation layer, will be responsible for visually displaying data to users. This includes the user interface elements, layout, and interaction design aimed at providing an intuitive user experience. On the other hand, the backend, representing the domain layer, will encapsulate the business logic, processing user requests, executing operations, and managing data flow between the server and the frontend. Finally, guaranteeing the persistence of user and event-related data is a critical aspect of our project. To achieve this, the University of Castilla-La Mancha (UCLM) has provided us with a dedicated server located in Toledo. This server acts as the central repository for storing and managing all critical data related to users and events
 
 # 5. Time Estimation 
 ### Functional Group 1: Event Attendee
@@ -81,7 +80,7 @@ Secondly, regarding the architecture, our strategy incorporates the design and i
 This group focuses on functionalities that are relevant to all users of the system, particularly attendees.
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|-------|-----------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1   | Login                       |  1       | 1   | 2        | 4      | 3              | 2       |
+| FR1 | UC1   | Login and registration      |  1       | 1   | 2        | 4      | 3              | 2       |
 | FR4 | UC4   | Register for an event       | 3        | 2   | 3        | 3      | 4              | 1       |
 | FR5 | UC5   | Calendar management for events| 3      | 1   | 2        | 3      | 3              | 2       |
 | FR6 | UC6   | Perform queries             | 3        | 3   | 4        | 5      | 6              | 4       |
@@ -93,7 +92,7 @@ This group focuses on functionalities that are relevant to all users of the syst
 This group is focused on functionalities related to the management and oversight of events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1   | Login                          | 1        | 1   | 2        | 4      | 3              | 2       |
+| FR1 | UC1   | Login and registration         | 1        | 1   | 2        | 4      | 3              | 2       |
 | FR8  | UC8   | Assign users to subject       | 3        | 4   | 6        | 7      | 6              | 3       |
 | FR7 | UC7  | Generate reports of surveys     | 6        | 2   | 3        | 4      | 4              | 2       |
 ### Functional Group 3: Event Organizer
@@ -101,7 +100,7 @@ This group is focused on functionalities related to the management and oversight
 This group includes functionalities specifically designed for users who organize events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
-| FR1  | UC1   | Login                         | 1        | 1   | 2        | 2      | 2              | 2       |
+| FR1  | UC1   | Login and registration        | 1        | 1   | 2        | 2      | 2              | 2       |
 | FR2  | UC2   | Event Management              | 2        | 2   | 3        | 4      | 4              | 3       |
 | FR3  | UC3   | Open an event                 | 2        | 2   | 3        | 4      | 4              | 3       |
 | FR9  | UC9  | Create certificates of attendance| 4   | 2   | 4        | 5      | 4              | 2       |
@@ -110,7 +109,7 @@ This group includes functionalities specifically designed for users who organize
 ## Functional Grouping
 | REC | UC | DEFINITION | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|----|------------|----------|-----|----------|--------|----------------|---------|
-| FR1 | UC1 | Login  | 1 | 3 | 6 | 8 | 7 | 6 |
+| FR1 | UC1 | Login and registration  | 1 | 3 | 6 | 8 | 7 | 6 |
 | FR2 | UC2 | Event Management | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR3 | UC3 | Open an event | 2 | 2 | 3 | 4 | 4 | 3 |
 | FR4 | UC4 | Register for an event | 3 | 2 | 3 | 3 | 4 | 1 |
@@ -137,6 +136,8 @@ Therefore, with the following planning, all the iterations of the project are su
 ![Calendar](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/01301d47-25c8-4f64-8c41-a47dbe35fed4)
 
 ![total_hours](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/db16ebe7-7e6d-4e34-b584-eee9d765249b)
+
+[Click here](https://github.com/AlejandroHoyo/ISO2-2023-A04/blob/main/iteration0-calendar/Calendar.ods) to view the calendar.
 
 # 6. Total budget
 In this scenario, the payable hours for each team member are determined by their respective roles. Firstly, we have a team comprising two requirement managers who charge at a rate of 100€/hour, totaling 200€/hour as they collaborate on requirements and corresponding analyses. Additionally, we have a second team of three designers, each charging at a rate of 60€/hour, totaling 180€/hour. Lastly, the third team includes one implementers charging at a rate of 30€/hour and one tester at 20€/hour. However, although these people belong to the same group, the number of hours worked by each one is done independently, as shown in the schedule above.
