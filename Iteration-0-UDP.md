@@ -12,7 +12,8 @@ To structure our project, we have determined the following assignments for the v
 **Secretary:** Luis Eduardo Fernández-Medina Cimas
 
 # 2. Functional Requirements 
-## Systems
+## Functional Groups
+
 We talked about the project's scope and agreed on the functional requirements for each user category. To clarify the functional requirements listed, we have decided to provide explanations for the functions encompassed by each FR.
 * **FR1 - Login and registration:** Enables users to log in and register in the system.  
 * **FR2 - Event Management:** Allows organizers to manage various aspects of events.  
