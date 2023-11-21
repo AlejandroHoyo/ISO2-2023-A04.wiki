@@ -79,7 +79,7 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 For this project, regarding the architecture, our strategy incorporates the design and implementation of both frontend and backend components. The frontend, constituting the presentation layer, will be responsible for visually displaying data to users. This includes the user interface elements, layout, and interaction design aimed at providing an intuitive user experience. On the other hand, the backend, representing the domain layer, will encapsulate the business logic, processing user requests, executing operations, and managing data flow between the server and the frontend. Finally, guaranteeing the persistence of user and event-related data is a critical aspect of our project. To achieve this, the University of Castilla-La Mancha (UCLM) has provided us with a dedicated server located in Toledo. This server acts as the central repository for storing and managing all critical data related to users and events
 
 # 5. Time Estimation 
-### Functional Group 1: Event Attendee
+### System 1: Event Attendee
 
 This group focuses on functionalities that are relevant to all users of the system, particularly attendees.
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
@@ -91,7 +91,7 @@ This group focuses on functionalities that are relevant to all users of the syst
 | FR11 | UC11 | Evaluate an event           | 5        | 2   | 3        | 4      | 5              | 3       |
 | FR10| UC10  | Request certificate         | 4        | 2   | 3        | 4      | 5              | 3       |
 
-### Functional Group 2: Event Manager
+### System 2: Event Manager
 
 This group is focused on functionalities related to the management and oversight of events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
@@ -99,7 +99,7 @@ This group is focused on functionalities related to the management and oversight
 | FR1 | UC1   | Login and registration         | 1        | 1   | 2        | 4      | 3              | 2       |
 | FR8  | UC8   | Assign users to subject       | 3        | 4   | 6        | 7      | 6              | 3       |
 | FR7 | UC7  | Generate reports of surveys     | 6        | 2   | 3        | 4      | 4              | 2       |
-### Functional Group 3: Event Organizer
+### System 3: Event Organizer
 
 This group includes functionalities specifically designed for users who organize events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
