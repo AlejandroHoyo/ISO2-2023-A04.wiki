@@ -3,7 +3,7 @@ The group has been divided into two couples and one group of three. Throughout t
 
 * **G1:** Luis Eduardo Fernández-Medina Cimas, Öykü Sedef Öztürk, Anatoli Zournatzi
 * **G2:** Juan Alcazar Morales, Adrián Gómez del Moral Rodríguez Madridejos
-* **G3:** Alejandro Del Hoyo Abad, Sergio Pozuelo Martín-Consuegra
+* **G3:** Alejandro Del Hoyo Abad, Sergio Pozuelo Martín-Consuegra.
 
 To structure our project, we have determined the following assignments for the various roles:
 
