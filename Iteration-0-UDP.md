@@ -145,3 +145,6 @@ In this scenario, the payable hours for each team member are determined by their
 Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (60 hours * 200€/hour for requirement managers) + (105 hours * 180€/hour for designers) + (90 hours * 30€/hour for implementer) + (27 * 20€/hour for testers) + 1000€ (Iteration 0) + 2000€ (Final iteration) = 37.140€
 
 Note: Time spent in project update meetings and addressing potential issues during various phases are not taking into account in the calculations as well as it's assumed that no supplementary expenses were added during the project.
+
+# 7. Notes
+Due to some feedback, given by Ismael during some lectures, we found some errors in the configuration management page and iteration 0 page. Because of this, the calendar is going to be affected, causing a delay in the analysis, design and implemenation of iteration 1. In addition, the use case diagrams have been upload, as well as, the versioning of the project.
