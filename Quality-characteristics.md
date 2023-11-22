@@ -1,4 +1,4 @@
-In this section of the work, we are going to discuss some quality characteristics of our project. Therefore, in Meeting 3, we discussed specific properties that define the overall quality of a product or system. These characteristics aid in evaluating and assessing the performance, usability, reliability, and effectiveness of a product or system.
+In this section of the work, we are going to discuss some quality characteristics of our project. Therefore, in Meeting 4, we discussed specific properties that define the overall quality of a product or system. These characteristics aid in evaluating and assessing the performance, usability, reliability, and effectiveness of a product or system.
 
 # 1. Reliability
 
