@@ -7,6 +7,7 @@ The diagram provided below illustrates the previously described analysis.
 
 # Design
 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/ea28c9ea-027a-4d20-9ee7-6abc034fb4a7)
 
 
 # Implementation
