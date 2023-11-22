@@ -33,13 +33,13 @@ Next, we've aligned the Functional Requirements (FRs) with their respective Use 
 | FR1  | UC1 | 1        | 1         | All Users        | Login and registration            |
 | FR2  | UC2 | 2        | 2         | Event Organizer  | Event management                  |
 | FR3  | UC3 | 2        | 3         | Event Organizer  | Open a particular event           |
-| FR4  | UC4 | 3        | 3         | Event Attendee   | Register for an event             |
+| FR4  | UC4 | 3        | 5         | Event Attendee   | Register for an event             |
 | FR5  | UC5 | 3        | 4         | Event Attendee   | Calendar management for events    |
-| FR6  | UC6 | 3        | 6         | Event Attendee   | Perform queries                   |
+| FR6  | UC6 | 3        | 7         | Event Attendee   | Perform queries                   |
 | FR7  | UC7 | 6        | 12        | Event Manager    | Generate reports                  |
-| FR8  | UC8 | 3        | 9         | Event Manager    | Assign users to subjects          |
-| FR9  | UC9 | 4        | 10        | Event Organizer  | Create certificates of attendance |
-| FR10 | UC10| 4        | 11        | Event Attendee   | Request certificate               |
+| FR8  | UC8 | 3        | 6         | Event Manager    | Assign users to subjects          |
+| FR9  | UC9 | 4        | 8         | Event Organizer  | Create certificates of attendance |
+| FR10 | UC10| 4        | 9         | Event Attendee   | Request certificate               |
 | FR11 | UC11| 5        | 10        | Event Attendee   | Evaluate event                    |
 | FR12 | UC12| 6        | 11        | Event Organizer  | Launch and manage queries         |
 
@@ -80,7 +80,7 @@ For this project, regarding the architecture, our strategy incorporates the desi
 # 5. Time Estimation 
 ### System 1: Event Attendee
 
-This group focuses on functionalities that are relevant to all users of the system, particularly attendees.
+This system focuses on functionalities that are relevant to all users of the system, particularly attendees.
 | REC | UC    | DEFINITION                  | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|-------|-----------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1 | UC1   | Login and registration      |  1       | 1   | 2        | 4      | 3              | 2       |
@@ -92,7 +92,7 @@ This group focuses on functionalities that are relevant to all users of the syst
 
 ### System 2: Event Manager
 
-This group is focused on functionalities related to the management and oversight of events.
+This system is focused on functionalities related to the management and oversight of events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1 | UC1   | Login and registration         | 1        | 1   | 2        | 4      | 3              | 2       |
@@ -100,16 +100,17 @@ This group is focused on functionalities related to the management and oversight
 | FR7 | UC7  | Generate reports of surveys     | 6        | 2   | 3        | 4      | 4              | 2       |
 ### System 3: Event Organizer
 
-This group includes functionalities specifically designed for users who organize events.
+This system includes functionalities specifically designed for users who organize events.
 | REC  | UC    | DEFINITION                    | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |------|-------|-------------------------------|----------|-----|----------|--------|----------------|---------|
 | FR1  | UC1   | Login and registration        | 1        | 1   | 2        | 2      | 2              | 2       |
 | FR2  | UC2   | Event Management              | 2        | 2   | 3        | 4      | 4              | 3       |
 | FR3  | UC3   | Open an event                 | 2        | 2   | 3        | 4      | 4              | 3       |
-| FR9  | UC9  | Create certificates of attendance| 4   | 2   | 4        | 5      | 4              | 2       |
+| FR9  | UC9  | Create certificates of attendance| 4      | 2   | 4        | 5       | 4              | 2       |
 | FR12  | UC12  | Launch and manage queries     | 6        | 2   | 3        | 4      | 4              | 3       |
 
-## Functional Grouping
+### System 4: Server
+This system encompasses the tasks and operations managed by the server.
 | REC | UC | DEFINITION | PRIORITY | REQ | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 |-----|----|------------|----------|-----|----------|--------|----------------|---------|
 | FR1 | UC1 | Login and registration  | 1 | 3 | 6 | 8 | 7 | 6 |
