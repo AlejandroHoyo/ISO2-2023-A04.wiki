@@ -141,11 +141,11 @@ Therefore, with the following planning, all the iterations of the project are su
 
 ![total_hours](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/db16ebe7-7e6d-4e34-b584-eee9d765249b)
 
-[Click here](https://github.com/AlejandroHoyo/ISO2-2023-A04/blob/main/iteration0-calendar/Calendar.ods) to view the calendar.
+[Click here](https://github.com/AlejandroHoyo/ISO2-2023-A04/blob/Documentation/Calendar.ods) to view the calendar.
 
 # 6. Total budget
 In this scenario, the payable hours for each team member are determined by their respective roles. Firstly, we have a team comprising two requirement managers who charge at a rate of 100€/hour, totaling 200€/hour as they collaborate on requirements and corresponding analyses. Additionally, we have a second team of three designers, each charging at a rate of 60€/hour, totaling 180€/hour. Lastly, the third team includes one implementers charging at a rate of 30€/hour and one tester at 20€/hour. However, although these people belong to the same group, the number of hours worked by each one is done independently, as shown in the schedule above.
 
-Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (60 hours * 200€/hour for requirement managers) + (105 hours * 180€/hour for designers) + (90 hours * 30€/hour for implementer) + (27 * 20€/hour for testers) + 1000€ (Iteration 0) + 2000€ (Final iteration) = 37140€
+Considering that Iteration 0 involved costs of 1000€ and the final iteration cost 2000€, the calculation is as follows: (60 hours * 200€/hour for requirement managers) + (105 hours * 180€/hour for designers) + (90 hours * 30€/hour for implementer) + (27 * 20€/hour for testers) + 1000€ (Iteration 0) + 2000€ (Final iteration) = 37.140€
 
 Note: Time spent in project update meetings and addressing potential issues during various phases are not taking into account in the calculations as well as it's assumed that no supplementary expenses were added during the project.
