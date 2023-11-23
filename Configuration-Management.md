@@ -1,8 +1,8 @@
 In this section, we will carry out the configuration plan our project will follow.
 # 1. Branches 
-We get to the conclusion that for each iteraction we will develop one functional requirement. We identified 13 functional requirements so, we decided to create the following branches:
+We get to the conclusion that for each iteration we will develop one functional requirement. We identified 13 functional requirements so, we decided to create the following branches:
 * 12 branches in total, 1 for implementation of each interaction (e.g. it1).
-* In addition, we will do the testing of each interaction in the same branch (e.g. it1-testing) to maintain the context of each iteration in a single branch. We all agree that in this way we are going to organized in a better way the seequential iterations.
+* In addition, we will do the testing of each interaction in the same branch (e.g. it1-testing) to maintain the context of each iteration in a single branch. We all agree that in this way we are going to organized in a better way the sequential iterations.
 * 1 documentation branch for files needed for wiki.
 * 1 main development branch-where the iteration will be merged.
 * 1 release branch where stable code will live.
