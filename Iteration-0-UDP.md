@@ -65,7 +65,8 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/96481313/ba149353-af73-4a75-8ba2-0c784f00df49)
 
 ## 3.3 Event Attendee
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/dbcc1887-d1be-4aa2-abf9-084ba8dbb51c)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/e3696e81-f81d-4529-8e1f-4da50f20dedf)
+
 
 ## 3.4 Server Aplication
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/96481313/8b9b8595-e89a-48aa-aa93-916b6d763cec)
