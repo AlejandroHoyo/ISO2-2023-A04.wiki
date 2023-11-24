@@ -10,6 +10,9 @@ In this case, the event organizer must be able to collect student attendance. Mo
 
 # Design
 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/7fa897d9-3301-432e-8172-efa046741dd5)
+
+
 # Implementation
 
 # Testing 
