@@ -8,6 +8,12 @@ In this case, the event organizer must be able to collect student attendance. Mo
 * In addition to online options, in-person events, if available, allow a Bluetooth connection through the staff member's application.
 * Students have the flexibility to register for in-person events using any of these three methods: geolocation, PIN/QR code, or Bluetooth connection.
 
+The following analysis diagram summarized the aforementioned requirements. 
+
+  
+![analysis_diagram_UC3](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/3ef0d568-ed98-4658-a826-4cafbe84b7eb)
+
+
 # Design
 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/1997cb39-f726-47e6-bf7e-ed9b704e5ae5)
