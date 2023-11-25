@@ -15,6 +15,7 @@ The following diagram could summarize the previous statement.
 
 # Design
 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/384d089a-61a6-48c2-b90c-c858c57490cd)
 
 # Implementation 
 
