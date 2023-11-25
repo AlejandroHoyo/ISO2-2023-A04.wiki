@@ -9,7 +9,7 @@ The diagram provided below illustrates the previously described analysis.
 
 The class diagram provides a high-level overview of the login system, categorizing the system components into three main sections: Presentation, Domain, and Persistence.
 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/c5f37a74-a90a-4e77-b104-0e94561ffb24)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/38109556-687c-4bcd-9d79-289764d649d7)
 
 
 # Implementation
