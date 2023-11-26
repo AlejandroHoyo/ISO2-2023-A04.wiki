@@ -16,7 +16,7 @@ The following analysis diagram summarized the aforementioned requirements.
 
 # Design
 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/1997cb39-f726-47e6-bf7e-ed9b704e5ae5)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/6c176233-621c-4179-9d86-7990c24f1e2e)
 
 
 # Implementation
