@@ -14,4 +14,8 @@ The class diagram provides a high-level overview of the login system, categorizi
 
 # Implementation
 
+Due to it was the first iteration and we did not know at that moment how to used maven. Alejandro help with the implementation creating a Maven project with the most simple archetype. Implementation was done following the class diagram developed in the design part.
+
 # Testing
+
+The test cases were implemented using JUnit. No bugs need to be fix ahving all the test cases passed the testing.
