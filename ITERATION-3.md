@@ -21,4 +21,8 @@ The following analysis diagram summarized the aforementioned requirements.
 
 # Implementation
 
+In this iteration we had create new classes to manage whenever an event is online and the attendance to these events, being in-person or online and implementation of new functionalities and new classes in presentation and the Attendee class in Domain. In addition, new classes are added to the persistence to work with the database.  
+
 # Testing 
+
+We have to fix an error in the nomenclature of the package's name. Everything fix and tested correctly
