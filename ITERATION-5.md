@@ -6,7 +6,8 @@ The following diagram illustrates the previous mentioned.
 ![Register_event](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/bc3e045a-071e-483a-a1d6-42981d518965)
 
 # Design  
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/32c4688c-3269-412d-93c3-45ff9fb6cf63)
+![Design_It5](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/ce1a3950-3803-4e87-ae17-f20a2b637316)
+
 
 # Implementation 
 
