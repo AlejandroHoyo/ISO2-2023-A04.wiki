@@ -16,5 +16,8 @@ This diagram sumarizes the previous statement:
 
 # Implementation
 
+New classes implemented related to the user's calendar and new functionalities added to the attendee class, as well as, new classes in the presentation class and persistence to manage these new type of data of a calendar.
 
 # Testing
+
+No errors found, source code clean and correct manage of data. 
