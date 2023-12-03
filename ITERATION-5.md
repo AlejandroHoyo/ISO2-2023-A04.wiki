@@ -11,4 +11,6 @@ The following diagram illustrates the previous mentioned.
 
 # Implementation 
 
+Reuse of classes in order to implement new functionalities, no further changes in the source code.
+
 # Testing
