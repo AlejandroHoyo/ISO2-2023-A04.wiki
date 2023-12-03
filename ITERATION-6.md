@@ -12,6 +12,8 @@ Hence, the following analysis diagram serves to illustrate the previously mentio
 
 
 # Design
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/cb7e848d-8d69-4300-8919-f01fdac4fedc)
+
 
 
 # Implementation
