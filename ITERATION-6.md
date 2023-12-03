@@ -12,7 +12,7 @@ Hence, the following analysis diagram serves to illustrate the previously mentio
 
 
 # Design
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/cb7e848d-8d69-4300-8919-f01fdac4fedc)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/131b00ed-4fdf-470a-bed3-a8f4fcc3c75e)
 
 
 
