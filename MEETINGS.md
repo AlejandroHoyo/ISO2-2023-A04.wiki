@@ -146,3 +146,34 @@ We agreed to split the roles in the following way:
 * Juan
 * Sergio
 * Adrián
+
+
+# Meeting #5 (25/11/23)
+In this meeting, we delved into Maven, an essential tool for our project. We also discussed strategies for uploading content to GitHub and coordinated our approach to commit management. Duration of the meeting: 2 hours.
+
+
+**Planning for the meeting:**
+1.  Learn about Maven
+2.  Coordination of commit management
+
+_1.Learn About Maven_
+
+ Overview of Maven as a build automation tool used primarily for Java projects. Discussion on Maven's project management and comprehension tool capabilities. Understanding the Project Object Model (POM) file and its significance in Maven projects.
+
+
+
+_2.Coordination of Commit Management_
+
+We developed commit standards, established a standard for commit messages and frequency of commits to maintain a clean and understandable commit history.
+
+
+**Attendance:**
+
+* Luis
+* Alejandro
+* Juan
+* Sergio
+* Adrián
+* Anatoly
+* Öykü
+
