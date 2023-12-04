@@ -14,3 +14,5 @@ The following diagram illustrates the previous mentioned.
 Reuse of classes in order to implement new functionalities, no further changes in the source code.
 
 # Testing
+
+The new functionalities work in the way they have to do surprinsily perfect so, no bugs are detected.
