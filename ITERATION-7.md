@@ -1,0 +1,16 @@
+
+During this iteration, we will be focusing on the UC6: Perform queries
+
+# Requirements and analysis
+For this use case, it would be required that the attendees are able to perform several queries related to the visualization of the events. More specifically, they should at least be able to perform the following operations:
+* Allow users to filter and view the availability of various events to identify the busiest ones based on attendance or scheduled activities
+* Enable users to specifically view the availability status, attendance, or scheduled resources for a particular event of interest
+* Provide users with the ability to set date ranges for planned events. This enables them to check if any events are scheduled within their specified timetable, allowing the opportunity for potential attendance.
+
+This could be summarized in the following analysis diagram:
+
+# Design 
+
+# Testing 
+
+
