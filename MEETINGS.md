@@ -131,9 +131,10 @@ Our discussion also covered the quality characteristics essential for the projec
 
 _5.Versioning_
 
-Based on the content of the latest version of the iteration plan and the changes in approach regarding the functional groups we developed the verioning for the project.
+Based on the content of the latest version of the iteration plan and the changes in approach regarding the functional groups we developed the versioning for the project.
 
 _6.Group roles_
+
 We agreed to split the roles in the following way:
 1. Requirement analysis: G3
 1. Design: G1
