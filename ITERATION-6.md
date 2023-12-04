@@ -18,5 +18,7 @@ Hence, the following analysis diagram serves to illustrate the previously mentio
 
 # Implementation
 
+Implementation of UC8 (assign users to subjects) was done correctly implementing some new classes to manage the data in the database and, also to be able to assign teacher or students to their correspond educational event. 
+Apart from that, implementing was delayed for some difficulties found in the designing part. 
 
 # Testing
