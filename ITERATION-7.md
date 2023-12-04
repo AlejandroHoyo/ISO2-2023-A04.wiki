@@ -8,6 +8,7 @@ For this use case, it would be required that the attendees are able to perform s
 * Provide users with the ability to set date ranges for planned events. This enables them to check if any events are scheduled within their specified timetable, allowing the opportunity for potential attendance.
 
 This could be summarized in the following analysis diagram:
+![analysis_diagram_iteration7](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/ea0077a6-4e7f-40fb-b23c-a6a8f51daae9)
 
 # Design 
 
