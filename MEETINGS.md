@@ -149,6 +149,7 @@ We agreed to split the roles in the following way:
 
 
 # Meeting #5 (25/11/23)
+
 In this meeting, we delved into Maven, an essential tool for our project. We also discussed strategies for uploading content to GitHub and coordinated our approach to commit management. Duration of the meeting: 2 hours.
 
 
