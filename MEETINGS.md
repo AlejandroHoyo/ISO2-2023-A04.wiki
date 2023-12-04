@@ -73,6 +73,7 @@ Today the whole group attended the meeting.
 * Öykü 
 
 # Meeting #3 (01/11/23)
+
 During the third meeting, the use cases were determined, as well as the modules in which the program will be divided.
 
 **Planning for the meeting:**
