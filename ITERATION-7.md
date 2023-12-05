@@ -12,6 +12,8 @@ This could be summarized in the following analysis diagram:
 
 # Design 
 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/e2707f18-f5ab-4120-b0cb-f98386301c46)
+
 # Implementation
 
 # Testing 
