@@ -8,6 +8,7 @@ For this case, it is required to perform the generation of certificate which val
 ![Analysis_Iteration8](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/146176265/29d4b87d-1146-43c5-b166-668fcd78702c)
 
 # Design
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/c4800b6f-a52c-462e-af0f-7bb06afda58c)
 
 # Implementation 
 
