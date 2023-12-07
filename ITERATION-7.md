@@ -16,6 +16,8 @@ This could be summarized in the following analysis diagram:
 
 # Implementation
 
+New functionality available to the user: perform queries in order to found the events that matched your search, for instance, by date range and, also a new characteristic of the event, by the capacity of the room. This new feature belongs to the implementation of the use case 6 (UC&).
+
 # Testing 
 
-
+Some bugs appeared during the testing of the new functionalities, an error caused some events to not been included in the proper queries they belong to. The bug was found in several minutes and, later, fixed. No more bugs found in the second test.
