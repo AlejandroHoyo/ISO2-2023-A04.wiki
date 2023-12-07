@@ -22,3 +22,5 @@ Implementation of UC8 (assign users to subjects) was done correctly implementing
 Apart from that, implementing was delayed for some difficulties found in the designing part. 
 
 # Testing
+
+New functionalities have been correctly implemented, no bugs found. Because of the delay in the design part and, consequently, the implementing phase, testing was delayed but, we are going to work some more hours and in our free days to catch up.
