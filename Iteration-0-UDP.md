@@ -50,7 +50,7 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 |----------------|-----------------------------------|
 | Inception      | it0                               |
 | Elaboration    | it1, it2, it3, it4                |
-| Construction   | it5, it6, it7, it8, it9, it10     |
+| Construction   | it5, it6, it7, it8, it9           |
 | Transition     | it10, it11, it12,                 |
 # 3. Use Case Diagrams
 **Each diagram:**
