@@ -6,7 +6,7 @@ This iteration aims to enable attendees to request certificates for particular e
 
 # Design
 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/c96ac890-56d8-42ad-af14-c4d29e7343b0)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/94419aa0-0fe3-48f6-b93e-0c4d30b0e233)
 
 # Implementation
 
