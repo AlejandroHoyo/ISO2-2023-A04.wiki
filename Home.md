@@ -20,4 +20,4 @@ The following environment will be used for the task:
 
 2nd problem: (Alejandro del Hoyo and Sergio Pozuelo)
 
-3rd problem: (Luis Eduardo Fernández, )
+3rd problem: (Luis Eduardo Fernández, Öykü Sedef Öztürk and Anatoli Zournatz)
