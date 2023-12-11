@@ -85,6 +85,7 @@ _1.GROUPING FUNCTIONAL REQUIREMENTS INTO USE CASES_
 
 _2.MODULES OF THE PROJECT_
 
+We decided to divide the project into four modules, each module is one kind of user plus the server application which are: Event Organizer, Event Manager, Event Attendee and Server application
 
 _3.PROJECT REVIEW_
 
