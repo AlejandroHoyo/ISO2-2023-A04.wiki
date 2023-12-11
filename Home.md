@@ -1,4 +1,4 @@
-# #Welcome to the ISO2-2023-A04 wiki!
+# Welcome to the ISO2-2023-A04 wiki!
 This Software Engineering 2 labwork has been carried out by group A04 composed of:
 
 * Luis Eduardo Fernández-Medina Cimas
@@ -13,3 +13,11 @@ The following environment will be used for the task:
 * Visual Paradigm
 * Eclipse IDE
 * Java-8 (Programming Language)
+
+# Testing practice repositories:
+
+1st problem: https://github.com/adriangm16/ISO2-2023-A04-Testing-P1 (Adrián Gómez del Moral and Juan Alcázar)
+
+2nd problem: (Alejandro del Hoyo and Sergio Pozuelo)
+
+3rd problem: (Luis Eduardo Fernández, )
