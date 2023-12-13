@@ -67,9 +67,8 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/6022f209-5006-4e7b-ad6c-60f8c142795a)
 
 
-## 3.4 Server Aplication
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/96481313/8b9b8595-e89a-48aa-aa93-916b6d763cec)
-
+## 3.4 Server Application
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/1f0c2fe6-b8ee-427a-ba14-991517519f60)
 # 4. Crucial considerations of the project
 For this project, regarding the architecture, our strategy incorporates the design and implementation of both frontend and backend components. The frontend, constituting the presentation layer, will be responsible for visually displaying data to users. This includes the user interface elements, layout, and interaction design aimed at providing an intuitive user experience. On the other hand, the backend, representing the domain layer, will encapsulate the business logic, processing user requests, executing operations, and managing data flow between the server and the frontend. Finally, guaranteeing the persistence of user and event-related data is a critical aspect of our project. To achieve this, the University of Castilla-La Mancha (UCLM) has provided us with a dedicated server located in Toledo. This server acts as the central repository for storing and managing all critical data related to users and events
 
