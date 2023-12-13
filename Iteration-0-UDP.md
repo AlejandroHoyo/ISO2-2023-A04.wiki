@@ -59,11 +59,9 @@ In the beginning phase, called Inception, the goal is to set the project's main 
 - Connect actors to their use cases to illustrate the interactions within the system.
 
 ## 3.1 Event Organizer
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/96481313/478231ef-74a1-483f-912d-33deeb4032b0)
-
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/0dfe5d9c-fb1a-491b-aaea-c0f0c1266f24)
 ## 3.2 Event Manager
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/96481313/ba149353-af73-4a75-8ba2-0c784f00df49)
-
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/460e80ae-4850-4750-a1da-c5342e1acdea)
 ## 3.3 Event Attendee
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/6022f209-5006-4e7b-ad6c-60f8c142795a)
 
