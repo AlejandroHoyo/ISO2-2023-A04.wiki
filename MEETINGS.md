@@ -189,16 +189,29 @@ In this meeting, we delved into Maven, an essential tool for our project. We als
 **Planning for the meeting:**
 1.  New branch organization
 2.  New Versioning
+3.  Modify Use Case Diagrams
+4.  New way of working
 
-_1.New branch organization_
+_1. New branch organization_
 
-The branch organization we have decided to carry out would be to establish 4 main branches (one per system). On each iteration, an iteration branch will be opened from each main branch where analysis, design, testing, and implementation will be updated. At the end of the iteration, each iteration branch will be merged into their respective main branches.
+The branch organization we have decided to carry out would be to establish 4 main branches (one per system). On each iteration, an iteration branch will be opened from each main branch where analysis, design, testing, and implementation will be updated. At the end of the iteration, each iteration branch will be merged into their respective main branches. In the following schema, an example of an iteration is explained:
+
+![Imagen de WhatsApp 2023-12-14 a las 13 02 35_6b2e70ec](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/0b4dfc4f-150d-4803-9e20-b810436ba436)
 
 
 
-_2.New Versioning_
+_2. New Versioning_
 
 We have made a new plan for versioning, indicating the version of each system on each iteration through which it can be consulted the state of each system at every phase of the project. Also, we added the beta and alpha releases of the project.
+
+_4. Modify Use Case Diagrams_
+
+Each use case diagram will be assigned a color to make them more identifiable, also some of them will be modified or reorganized.
+
+_4. A new way of working_
+
+pom y maven, 
+
 
 
 **Attendance:**
