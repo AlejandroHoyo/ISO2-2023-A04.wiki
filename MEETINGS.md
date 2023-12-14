@@ -183,7 +183,7 @@ We developed commit standards, established a standard for commit messages and fr
 
 # Meeting #6 (15/12/23)
 
-In this meeting, we delved into Maven, an essential tool for our project. We also discussed strategies for uploading content to GitHub and coordinated our approach to commit management. Duration of the meeting: 2 hours.
+After a chat with Ismael, we identified several issues our project had, and we decided to spend this meeting fixing those issues and changing the way we do some aspects of the project. This meeting had a duration of 2'5 hours.
 
 
 **Planning for the meeting:**
@@ -210,7 +210,7 @@ Each use case diagram will be assigned a color to make them more identifiable, a
 
 _4. A new way of working_
 
-pom y maven, 
+One pom per system
 
 
 
