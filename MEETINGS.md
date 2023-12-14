@@ -196,7 +196,7 @@ _1. New branch organization_
 
 The branch organization we have decided to carry out would be to establish 4 main branches (one per system). On each iteration, an iteration branch will be opened from each main branch where analysis, design, testing, and implementation will be updated. At the end of the iteration, each iteration branch will be merged into their respective main branches. In the following schema, an example of an iteration is explained:
 
-![Imagen de WhatsApp 2023-12-14 a las 13 02 35_6b2e70ec](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/0b4dfc4f-150d-4803-9e20-b810436ba436)
+![Imagen de WhatsApp 2023-12-14 a las 13 06 45_f4b50b3a](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/6d303d6c-9d69-49cc-bc1e-f89d64933d12)
 
 
 
