@@ -181,3 +181,33 @@ We developed commit standards, established a standard for commit messages and fr
 * Anatoly
 * Öykü
 
+# Meeting #6 (15/12/23)
+
+In this meeting, we delved into Maven, an essential tool for our project. We also discussed strategies for uploading content to GitHub and coordinated our approach to commit management. Duration of the meeting: 2 hours.
+
+
+**Planning for the meeting:**
+1.  New branch organization
+2.  New Versioning
+
+_1.New branch organization_
+
+The branch organization we have decided to carry out would be to establish 4 main branches (one per system). On each iteration, an iteration branch will be opened from each main branch where analysis, design, testing, and implementation will be updated. At the end of the iteration, each iteration branch will be merged into their respective main branches.
+
+
+
+_2.New Versioning_
+
+We have made a new plan for versioning, indicating the version of each system on each iteration through which it can be consulted the state of each system at every phase of the project. Also, we added the beta and alpha releases of the project.
+
+
+**Attendance:**
+
+* Luis
+* Alejandro
+* Juan
+* Sergio
+* Adrián
+* Anatoly
+* Öykü
+
