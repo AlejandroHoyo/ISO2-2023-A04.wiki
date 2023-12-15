@@ -9,6 +9,7 @@ The following diagram summarize the above requirement
 # Design
 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/214967d5-1e2b-4113-a22d-8c3c41c51517)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/6dfd9331-2c83-4362-bc3e-c19e4013cde9)
 
 
 # Implementation
