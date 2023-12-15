@@ -25,7 +25,7 @@ The format that is going to be used for versioning is M.m.p (Major.Minor.Patch).
 | 8         | v0.8.0           | v0.2.0                 | v0.4.0                    | v0.4.0                  |                         |
 | 9         | v0.9.0           | v0.2.0                 | v0.4.0                    | v0.5.0                  |                         |
 | 10        | v0.10.0          | v0.2.0                 | v0.2.0                    | v0.6.0                  |                         |
-| 11        | v0.11.0          | v0.2.0                 | v0.3.0                    | v0.6.0 (Alpha)          | (Alpha)                 |
+| 11        | v0.11.0          | v0.2.0                 | v0.3.0                    | v0.6.0                  | (Alpha)                 |
 | 12        | v0.12.0          | v0.3.0                 | v0.3.0                    | v0.6.0                  | Final version (Beta)    |
 
 
