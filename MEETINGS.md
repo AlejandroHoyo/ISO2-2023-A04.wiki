@@ -183,7 +183,7 @@ We developed commit standards, established a standard for commit messages and fr
 
 # Meeting #6 (15/12/23)
 
-After a chat with Ismael, we identified several issues our project had, and we decided to spend this meeting fixing those issues and changing the way we do some aspects of the project. This meeting had a duration of 2'5 hours.
+After a chat with Ismael, we identified several issues our project had, and we decided to spend this meeting fixing those issues and changing the way we do some aspects of the project. This meeting had a duration of 3'5 hours.
 
 
 **Planning for the meeting:**
