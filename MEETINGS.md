@@ -191,6 +191,8 @@ After a chat with Ismael, we identified several issues our project had, and we d
 2.  New Versioning
 3.  Modify Use Case Diagrams
 4.  New way of working
+5.  Repetition or Iteration 9
+6.  Indicate version in commits
 
 _1. New branch organization_
 
@@ -212,7 +214,14 @@ _4. A new way of working_
 
 One pom per system
 
+_5. Repetition or Iteration 9_
 
+We have decided to remake iteration 9 in the new format, as Ismael told us that we need 4 properly implemented iterations, and if we started by iteration 10 we could only do 3 more. 
+
+
+_2. Indicate version in commits_
+
+We decided to upload the version of each system in each commit from the start of iteration 9
 
 **Attendance:**
 
