@@ -30,12 +30,12 @@ The format that is going to be used for versioning is M.m.p (Major.Minor.Patch).
 
 
 ## Bugfix
-- In the case of any error appearances or bugs that have to be fixed we will solve or errors and bugs on the corresponding test branch and the "Patch" number will be increased, e.g.:
+- In the case of any error appearances or bugs that have to be fixed we will solve errors and bugs on the corresponding test branch and the "Patch" number will be increased, e.g.:
 * An error in testing it2 that leads us to fix 3 bugs: v.0.1.3
 * 10 bug fixes in iteration 8: v.0.7.10
 
 ## Release
-- **Server Final Version:** Iteration 12-v0.12.0 (Alpha)
+- **Server Final Version:** Iteration 12-v0.12.0 (Beta)
 - **Event Manager Final Version:** Iteration 12-v0.3.0
 - **Event Organizer Final Version:** Iteration 11-v0.3.0
 - **Event Attendee Final Version:** Iteration 10-v0.6.0
