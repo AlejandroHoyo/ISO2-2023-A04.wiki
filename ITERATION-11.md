@@ -3,7 +3,7 @@ During this iteration, we will be focused on the the UC11: Launch and manage que
 # Requeriments and analysis
 For this case, the event organizer has to be able to manage diverse queries that can be customized based on event categories, specific student groups, and designated timeframes. More specifically, it should be able to acomplish the following: 
 
-1. **Students attending a specific event:** Generate a roster of students who attended a particular event.
+1. **Students attending a specific event:** Generate a list of students who attended a particular event.
 
 2. **Events attended by a specific student:** Retrieve a list of all events attended by a particular student.
 
