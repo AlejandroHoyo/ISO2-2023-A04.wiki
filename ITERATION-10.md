@@ -9,10 +9,8 @@ The following diagram summarizes the previous mentioned.
 
 
 # Design 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/e36610a5-7c68-4522-a15a-71e060e87719)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/17bee6c1-6da4-4e91-a415-8239e88d2bf7)
 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/dc3408e7-5e61-4121-80bf-c91bcc27c20e)
-
-# Implementation 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/666deda9-96d8-4541-b97f-cb9c99f0a23d)
 
 # Testing
