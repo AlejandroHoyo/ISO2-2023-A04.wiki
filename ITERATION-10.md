@@ -9,7 +9,7 @@ The following diagram summarizes the previous mentioned.
 
 
 # Design 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/b9f021ee-e06c-46f0-bf62-5bf0700f0ad7)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/e36610a5-7c68-4522-a15a-71e060e87719)
 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/dc3408e7-5e61-4121-80bf-c91bcc27c20e)
 
