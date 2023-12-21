@@ -14,6 +14,7 @@ Moreover, the following diagram summarizes the previous mention
 
 
 # Design 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/b5468ee7-1f0a-438a-8373-5eb136f520dd)
 
 # Implementation 
 
