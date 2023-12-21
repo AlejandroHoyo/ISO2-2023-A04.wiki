@@ -20,7 +20,7 @@ Moreover, these aspects will be performed as it is shown in the following diagra
 
 
 # Design 
-![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/0d97e1b2-d5d8-44b3-b37b-5e2bcc2a46e8)
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/dbeb7897-9e70-46c4-a19e-d315dae9287b)
 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/1bfeb2ea-a80f-4fb2-a991-41f61af9bfdb)
 
