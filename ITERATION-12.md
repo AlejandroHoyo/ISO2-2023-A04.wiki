@@ -9,11 +9,13 @@ For this case, it is required that the event manager is able to generate several
 
 - **Generate in-depth reports presenting the outcomes derived from quality surveys conducted for the event. These reports would encapsulate feedback received, survey responses, and key insights garnered to assess the event's overall quality and identify areas for potential enhancement.**
 
-Moreover, the following diagram summarizes the previous mention
+Moreover, the following diagram summarizes the previously mentioned
 
 
 
 # Design 
+![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/3dced2e1-4352-44d4-a78a-6b67790577b3)
+
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/b5468ee7-1f0a-438a-8373-5eb136f520dd)
 
 # Implementation 
