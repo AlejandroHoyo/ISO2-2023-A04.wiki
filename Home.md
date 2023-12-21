@@ -18,6 +18,6 @@ The following environment will be used for the task:
 
 1st problem: https://github.com/adriangm16/ISO2-2023-A04-Testing-P1 (Adrián Gómez del Moral and Juan Alcázar)
 
-2nd problem: https://github.com/LuisFernandezMedina/-ISO2-2023-A04-Testing-P2(Luis Eduardo Fernández, Öykü Sedef Öztürk and Anatoli Zournatz)
+2nd problem: https://github.com/LuisFernandezMedina/-ISO2-2023-A04-Testing-P2.git (Luis Eduardo Fernández, Öykü Sedef Öztürk and Anatoli Zournatz)
 
 3rd problem: https://github.com/AlejandroHoyo/ISO2-2023-A04-Testing-P3.git (Alejandro del Hoyo and Sergio Pozuelo)
