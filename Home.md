@@ -16,8 +16,8 @@ The following environment will be used for the task:
 
 # Testing practice repositories:
 
-1st problem: https://github.com/adriangm16/ISO2-2023-A04-Testing-P1 (Adrián Gómez del Moral and Juan Alcázar)
+1st problem: https://github.com/adriangm16/ISO2-2023-A04-Testing-P1 
 
-2nd problem: https://github.com/LuisFernandezMedina/-ISO2-2023-A04-Testing-P2 (Luis Eduardo Fernández, Öykü Sedef Öztürk and Anatoli Zournatz)
+2nd problem: https://github.com/LuisFernandezMedina/-ISO2-2023-A04-Testing-P2 
 
-3rd problem: https://github.com/AlejandroHoyo/ISO2-2023-A04-Testing-P3 (Alejandro del Hoyo and Sergio Pozuelo)
+3rd problem: https://github.com/AlejandroHoyo/ISO2-2023-A04-Testing-P3
