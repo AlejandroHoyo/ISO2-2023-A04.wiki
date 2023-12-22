@@ -11,5 +11,7 @@ For this case, it is required to perform the generation of certificate which val
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/c4800b6f-a52c-462e-af0f-7bb06afda58c)
 
 # Implementation 
+Implementation was done based on the class diagram and analysis diagram. New functionalities: generate PDF document, digital teacher's signing and the correct send of documents.
 
 # Testing
+An error was found relates to teacher's signature in the document. Fixed and re-updated the implementation with no errors.
