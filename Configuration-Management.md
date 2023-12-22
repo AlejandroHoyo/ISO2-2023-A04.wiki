@@ -12,6 +12,7 @@ After a talk with Ismael, we changed our approach to the versioning of our proje
 # 2. Versioning (Used after Iteration 8)
 The format that is going to be used for versioning is M.m.p (Major.Minor.Patch). Starting in version number 0.0.0 with each iteration we will increase the number "Minor". With the completion of each iteration testing, commits will be done in each branch and we will move forward to the next iteration, specifying the version of the code that depends on the bug fixes in each iteration after the testing of each iteration.
 ## Traceability Table
+In this case, please note that the version numbers listed in the table correspond to the versions assigned to the systems upon completion of the iteration, not during their development.
 
 | Iteration | Server Version | Event Manager Version | Event Organizer Version | Event Attendee Version | Notes                   |
 |-----------|-----------------|-----------------------|--------------------------|------------------------|-------------------------|
