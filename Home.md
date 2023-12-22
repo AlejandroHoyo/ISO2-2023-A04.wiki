@@ -2,7 +2,7 @@
 This Software Engineering 2 labwork has been carried out by group A04 composed of:
 
 * Luis Eduardo Fernández-Medina Cimas
-* Juan Alcazar Morales
+* Juan Alcázar Morales
 * Alejandro Del Hoyo Abad
 * Sergio Pozuelo Martín-Consuegra
 * Adrián Gómez del Moral Rodríguez Madridejos
