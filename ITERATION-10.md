@@ -13,4 +13,8 @@ The following diagram summarizes the previous mentioned.
 
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/666deda9-96d8-4541-b97f-cb9c99f0a23d)
 
+# Implementation
+New functionality was implemented in the attendee module, attendees of an event can now rate it and give some feedback to the event organizer.
+
 # Testing
+An error was found with the chat that allows attendees to give feedback of the event. Some adjust were made and the feedback chat's bug was fixed.
