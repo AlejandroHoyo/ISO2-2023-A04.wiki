@@ -1,8 +1,10 @@
 # Group assesment
-As a team, we faced several challenges during the project's development, particularly in effectively organizing the entire project. Initially, we grappled with how to structure the project and manage Git workflows. In the early stages, we believed that treating the project as a cohesive unit, rather than breaking it into distinct components, was the best approach. However, as we progressed, we realized the limitations of this strategy. We eventually integrated both approaches, understanding the necessity of treating the systems within our project as separate modules, each requiring its own 'pom.xml' files. Consequently, while we continued iterating, we began distinguishing in a better way the different systems involved in each iteration. This approach significantly enhanced our ability to handle multiple systems efficiently using Maven.
-
 
 ## Course opinion
+
+As a team, we faced several challenges during the project's development, particularly in effectively organizing the entire project. Initially, we grappled with how to structure the project and manage Git workflows. In the early stages, we believed that treating the project as a cohesive unit, rather than breaking it into distinct components, was the best approach. However, as we progressed, we realized the limitations of this strategy. We eventually integrated both approaches, understanding the necessity of treating the systems within our project as separate modules, each requiring its own pom.xml files. Consequently, while we continued iterating, we began distinguishing in a better way the different systems involved in each iteration. This approach significantly enhanced our ability to handle multiple systems efficiently using Maven.
+
+Furthermore, in relation to the initial iteration of UDP and the iterative and incremental strategy adopted for this project, we encountered difficulties in understanding how to effectively work with them because it's a methodology we hadn't previously used. Consequently, there were phases that felt frustrating as we had to rethink certain completed stages and readjust ourselves to the imposed deadlines, resulting in considerable stress at certain moments. Due to this, we believe that with better preparation from the beginning, many of these problems could have been avoided.
 
 ## Score
 Overall, we did our best in working with GitHub and Maven, along with designing and organizing the various diagrams and stages required for completion. However, as mentioned, we faced several difficulties throughout this project. Despite our efforts to overcome them, we couldn't entirely stay focused on the ultimate goal. Consequently, we have collectively decided to lower our final group score, specifically to 6.5/10.
@@ -21,8 +23,13 @@ For my personal opinion, the initial stages for the development of the project w
 
 Then, I believe my grade should be a 7/10 since despite the aforementioned, I think I have put in considerable effort into the project as I have always tried to ensure that the project progresses in the best possible manner, particularly by resolving errors. Additionally, I believe part of this grade reflects the time I spent explaining to my mates how to properly use GitHub.
 
-
 ### What I learned
+
+Being honest, the primary learning I gained from this project was becoming familiar with Git flow. However, it was only in the later stages that I realized the project's objective was much broader, particularly in understanding the various components comprising the entire project.
+
+Additionally, I learned firsthand the significance of establishing effective communication among team members, which is crucial for success in such projects. Initially, this was challenging and frustrating, but with practice and time, we managed to overcome these hurdles, eventually achieving a suitable synchronization that made me immensely proud of my team.
+
+In conclusion, this project has been one of the most challenging in my entire academic career, even though we only developed a prototype of the application and it's not functional. Nevertheless, I firmly believe that despite all the Adversities, this Software Engineering project is crucial in Understanding the essence of effective planning and coherent decision-making execution.
 
 ## Luis Eduardo Fernández-Medina Cimas
 
