@@ -36,13 +36,12 @@ In this case, please note that the version numbers listed in the table correspon
 * 10 bug fixes in iteration 8: v.0.7.10
 
 ## Release
-- **Server Final Version:** Iteration 12-v0.12.0 (Beta)
-- **Event Manager Final Version:** Iteration 12-v0.3.0
-- **Event Organizer Final Version:** Iteration 11-v0.3.0
-- **Event Attendee Final Version:** Iteration 10-v0.6.0
+- **Server Pre-release Version:** Iteration 12-v0.12.0 
+- **Event Manager Pre-release Version:** Iteration 12-v0.3.0
+- **Event Organizer Pre-release Version:** Iteration 11-v0.5.0
+- **Event Attendee Pre-release Version:** Iteration 10-v0.6.0
 
-
-
+In this case, we have decided that the final release for all the systems will be labeled with the versioning v1.0.0 and the corresponding branches won't be merged to the main.
 
 
 # 3.Old Approach
