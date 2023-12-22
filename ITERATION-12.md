@@ -3,8 +3,6 @@ During this last iteration, we will be focused on the UC7: Generate reports
 # Requirements and analysis
 For this case, it is required that the event manager is able to generate several types of reports. More specifically, he should be able to do the following:
 
-For this case, it is required that the event manager is able to generate several types of reports. More specifically, he should be able to do the following:
-
 - **Compile detailed reports reflecting the operational activities of an event organizer, highlighting specifics like the quantity of individualized tutorials organized by a particular teacher.**
 
 - **Develop comprehensive attendance reports adapted to specific attendee categories, showcasing statistical insights**. For instance, this could involve analyzing the attendance records of individual students regarding class participation or tracking the presence of administrative and services staff in management meetings.
@@ -24,5 +22,8 @@ Moreover, the following diagram summarizes the previously explained:
 ![image](https://github.com/AlejandroHoyo/ISO2-2023-A04/assets/92044398/b5468ee7-1f0a-438a-8373-5eb136f520dd)
 
 # Implementation 
+In this iteration event manager required to be added a new ability, to generate reports based on the event's rate and students' feedback.
+New functionality added correctly in the event manager module.
 
 # Testing
+No bugs need to be fixed. Testing resulted positively.
