@@ -48,7 +48,7 @@ The format that is going to be used for versioning is M.m.p (Major.Minor.Patch).
 
 In this section, we explain the versioning we used from iterations 1-9 to plan our project but decided to change it and follow the new versioning after iteration 8.
 
-##1. Branches 
+## 1. Branches 
 e get to the conclusion that for each iteration we will develop one functional requirement.
 We identified 12 functional requirements so, we decided to create the following branches:
 * 12 branches in total, 1 for implementation of each interaction (e.g. iteration1).
@@ -57,7 +57,7 @@ We identified 12 functional requirements so, we decided to create the following 
 * 1 main development branch-where the iteration will be merged.
 * 1 release branch where stable code will live.
 
-##2. Versioning 
+## 2. Versioning 
 The format that is going to be used for versioning is M.m.p (Major.Minor.Patch). Starting in the version number 0.0.0 and in each iteration we will increasing the number "Minor", e.g.:
 * iteration 1 - v.0.0.0
 * iteration 2 - v.0.1.0
