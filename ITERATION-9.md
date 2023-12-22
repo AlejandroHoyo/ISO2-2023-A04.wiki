@@ -13,7 +13,7 @@ The following diagram summarizes the above requirement
 
 
 # Implementation
-Due to some new feedback of the teacher, the project was re-organised in different modules, alongside with the distribution of previous classes, a new functionality was implemented, the ability to request a certificate of attendance.  
+Due to some new feedback of the teacher, the project was re-organised in different modules, alongside with the distribution of previous classes, a new functionality was implemented in the attendee module, the ability to request a certificate of attendance.  
 
 # Testing 
 Implementation was tested and no errors were found.
